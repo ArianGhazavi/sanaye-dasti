@@ -4,41 +4,49 @@
 <head>
   <meta charset="UTF-8">
 
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>صنایع دستی قضاوی | هنر اصیل اصفهان</title>
+  <title>صنایع دستی قضاوی | میناکاری، قلم‌زنی و خاتم‌کاری اصفهان</title>
 
-  <meta
-    name="description"
-    content="صنایع دستی قضاوی؛ روایت هنر اصیل اصفهان در میناکاری، قلم‌زنی، خاتم‌کاری و صنایع دستی ایرانی."
-  >
+  <meta name="description"
+    content="صنایع دستی قضاوی؛ آشنایی با هنرهای اصیل اصفهان، میناکاری، قلم‌زنی، خاتم‌کاری و ظروف مسی دست‌ساز. مشاهده مجموعه محصولات و راه‌های ارتباط با ما.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="صنایع دستی قضاوی">
+  <meta name="theme-color" content="#034544">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:site_name" content="صنایع دستی قضاوی">
+  <meta property="og:title" content="صنایع دستی قضاوی | هنر اصیل اصفهان">
+  <meta property="og:description" content="روایت هنر اصیل اصفهان در میناکاری، قلم‌زنی، خاتم‌کاری و صنایع دستی ایرانی.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/webp" href="./images/logo.webp">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "صنایع دستی قضاوی",
+    "description": "مجموعه صنایع دستی ایرانی با تمرکز بر هنرهای اصیل اصفهان، از جمله میناکاری، قلم‌زنی، خاتم‌کاری و ظروف مسی.",
+    "areaServed": {
+      "@type": "City",
+      "name": "اصفهان"
+    },
+    "knowsAbout": ["میناکاری", "قلم‌زنی", "خاتم‌کاری", "صنایع دستی اصفهان", "ظروف مسی"]
+  }
+  </script>
 
-  <link
-    rel="preconnect"
-    href="https://fonts.googleapis.com"
-  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
 
-  <link
-    rel="preconnect"
-    href="https://fonts.gstatic.com"
-    crossorigin
-  >
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
   <link
     href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap"
-    rel="stylesheet"
-  >
+    rel="stylesheet">
 
-  <script
-    src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js">
   </script>
 
 
   <style>
-
     :root {
 
       --turquoise: #087f7b;
@@ -86,12 +94,10 @@
         sans-serif;
 
       background:
-        linear-gradient(
-          180deg,
+        linear-gradient(180deg,
           #f7f4ec 0%,
           #ffffff 40%,
-          #f2eee4 100%
-        );
+          #f2eee4 100%);
 
       color: var(--text);
 
@@ -115,17 +121,12 @@
       opacity: .25;
 
       background-image:
-        radial-gradient(
-          circle at 20% 20%,
-          rgba(8,127,123,.12) 0,
-          transparent 30%
-          
-        ),
-        radial-gradient(
-          circle at 80% 70%,
-          rgba(201,154,61,.12) 0,
-          transparent 30%
-        );
+        radial-gradient(circle at 20% 20%,
+          rgba(8, 127, 123, .12) 0,
+          transparent 30%),
+        radial-gradient(circle at 80% 70%,
+          rgba(201, 154, 61, .12) 0,
+          transparent 30%);
 
     }
 
@@ -142,7 +143,7 @@
 
 
     img {
-    
+
       max-width: 100%;
     }
 
@@ -175,19 +176,19 @@
       z-index: 1000;
 
       background:
-        rgba(255,255,255,.78);
+        rgba(255, 255, 255, .78);
 
       backdrop-filter: blur(20px);
 
       -webkit-backdrop-filter: blur(20px);
 
       border:
-        1px solid rgba(8,127,123,.16);
+        1px solid rgba(8, 127, 123, .16);
 
       border-radius: 22px;
 
       box-shadow:
-        0 15px 45px rgba(0,0,0,.08);
+        0 15px 45px rgba(0, 0, 0, .08);
 
     }
 
@@ -226,6 +227,18 @@
     }
 
 
+    .brand-logo {
+      width: 48px;
+      height: 48px;
+      flex: 0 0 48px;
+      display: block;
+      object-fit: cover;
+      border-radius: 50%;
+      background: #d8d3c8;
+      border: 1px solid rgba(201, 154, 61, .55);
+      box-shadow: 0 5px 16px rgba(0, 0, 0, .16);
+    }
+
     .brand-symbol {
 
       width: 38px;
@@ -241,14 +254,12 @@
       color: var(--gold-light);
 
       background:
-        linear-gradient(
-          135deg,
+        linear-gradient(135deg,
           var(--turquoise-deep),
-          var(--turquoise)
-        );
+          var(--turquoise));
 
       box-shadow:
-        0 7px 20px rgba(8,127,123,.25);
+        0 7px 20px rgba(8, 127, 123, .25);
 
     }
 
@@ -337,20 +348,18 @@
 
     .hero {
 
-  min-height: 100vh;
-  position: relative;
-  display: grid;
-  align-items: center;
-  padding: 150px 0 80px;
+      min-height: 100vh;
+      position: relative;
+      display: grid;
+      align-items: center;
+      padding: 150px 0 80px;
 
-  background:
-    linear-gradient(
-      90deg,
-      rgba(247,244,236,.96) 0%,
-      rgba(247,244,236,.72) 45%,
-      rgba(247,244,236,.25) 100%
-    ),
-    url("images/hero-bg.png") center / cover no-repeat;
+      background:
+        linear-gradient(90deg,
+          rgba(247, 244, 236, .96) 0%,
+          rgba(247, 244, 236, .72) 45%,
+          rgba(247, 244, 236, .25) 100%),
+        url("images/hero-bg.webp") center / cover no-repeat;
 
     }
 
@@ -368,11 +377,9 @@
       border-radius: 50%;
 
       background:
-        radial-gradient(
-          circle,
-          rgba(8,127,123,.18),
-          transparent 68%
-        );
+        radial-gradient(circle,
+          rgba(8, 127, 123, .18),
+          transparent 68%);
 
       top: 0;
 
@@ -396,11 +403,9 @@
       border-radius: 50%;
 
       background:
-        radial-gradient(
-          circle,
-          rgba(201,154,61,.15),
-          transparent 70%
-        );
+        radial-gradient(circle,
+          rgba(201, 154, 61, .15),
+          transparent 70%);
 
       bottom: -200px;
 
@@ -565,14 +570,12 @@
       color: white;
 
       background:
-        linear-gradient(
-          135deg,
+        linear-gradient(135deg,
           var(--turquoise),
-          var(--turquoise-deep)
-        );
+          var(--turquoise-deep));
 
       box-shadow:
-        0 15px 35px rgba(8,127,123,.25);
+        0 15px 35px rgba(8, 127, 123, .25);
 
     }
 
@@ -582,14 +585,12 @@
       color: white;
 
       background:
-        linear-gradient(
-          135deg,
+        linear-gradient(135deg,
           var(--gold-light),
-          var(--gold-dark)
-        );
+          var(--gold-dark));
 
       box-shadow:
-        0 15px 35px rgba(201,154,61,.22);
+        0 15px 35px rgba(201, 154, 61, .22);
 
     }
 
@@ -633,10 +634,10 @@
       border-radius: 20px;
 
       background:
-        rgba(255,255,255,.86);
+        rgba(255, 255, 255, .86);
 
       border:
-        1px solid rgba(8,127,123,.16);
+        1px solid rgba(8, 127, 123, .16);
 
       box-shadow: var(--shadow);
 
@@ -769,17 +770,17 @@
     .product-card {
 
       background:
-        rgba(255,255,255,.9);
+        rgba(255, 255, 255, .9);
 
       border:
-        1px solid rgba(8,127,123,.12);
+        1px solid rgba(8, 127, 123, .12);
 
       border-radius: 25px;
 
       overflow: hidden;
 
       box-shadow:
-        0 15px 50px rgba(0,0,0,.06);
+        0 15px 50px rgba(0, 0, 0, .06);
 
       transition:
         transform .35s,
@@ -795,7 +796,7 @@
       transform: translateY(-9px);
 
       box-shadow:
-        0 25px 60px rgba(3,69,68,.14);
+        0 25px 60px rgba(3, 69, 68, .14);
 
     }
 
@@ -809,11 +810,9 @@
       overflow: hidden;
 
       background:
-        linear-gradient(
-          135deg,
+        linear-gradient(135deg,
           var(--turquoise-deep),
-          var(--turquoise)
-        );
+          var(--turquoise));
 
     }
 
@@ -831,8 +830,7 @@
     }
 
 
-    .product-card:hover
-    .product-image img {
+    .product-card:hover .product-image img {
 
       transform: scale(1.07);
 
@@ -856,11 +854,9 @@
       font-weight: 900;
 
       background:
-        radial-gradient(
-          circle at center,
+        radial-gradient(circle at center,
           #087f7b,
-          #034544
-        );
+          #034544);
 
     }
 
@@ -954,7 +950,7 @@
       padding: 60px 20px;
 
       border:
-        1px dashed rgba(8,127,123,.3);
+        1px dashed rgba(8, 127, 123, .3);
 
       border-radius: 22px;
 
@@ -970,11 +966,9 @@
     .esfahan {
 
       background:
-        linear-gradient(
-          135deg,
+        linear-gradient(135deg,
           var(--turquoise-deep),
-          #076f6b
-        );
+          #076f6b);
 
       color: white;
 
@@ -987,7 +981,7 @@
 
     .esfahan::before {
 
-      content: "";
+      content: "ytuytuyt";
 
       position: absolute;
 
@@ -998,7 +992,7 @@
       border-radius: 50%;
 
       border:
-        1px solid rgba(255,255,255,.08);
+        1px solid rgba(255, 255, 255, .08);
 
       top: -300px;
 
@@ -1016,7 +1010,7 @@
 
     .esfahan .section-heading p {
 
-      color: rgba(255,255,255,.72);
+      color: rgba(255, 255, 255, .72);
 
     }
 
@@ -1026,7 +1020,7 @@
       display: grid;
 
       grid-template-columns:
-        repeat(3,1fr);
+        repeat(3, 1fr);
 
       gap: 20px;
 
@@ -1044,16 +1038,14 @@
       padding: 25px;
 
       border:
-        1px solid rgba(255,255,255,.13);
+        1px solid rgba(255, 255, 255, .13);
 
       border-radius: 24px;
 
       background:
-        linear-gradient(
-          145deg,
-          rgba(255,255,255,.12),
-          rgba(255,255,255,.04)
-        );
+        linear-gradient(145deg,
+          rgba(255, 255, 255, .12),
+          rgba(255, 255, 255, .04));
 
       backdrop-filter: blur(10px);
 
@@ -1074,7 +1066,7 @@
         translateY(-8px);
 
       border-color:
-        rgba(227,189,105,.6);
+        rgba(227, 189, 105, .6);
 
     }
 
@@ -1096,7 +1088,7 @@
       color: var(--gold-light);
 
       border:
-        1px solid rgba(227,189,105,.5);
+        1px solid rgba(227, 189, 105, .5);
 
       font-size: 28px;
 
@@ -1114,7 +1106,7 @@
 
     .landmark p {
 
-      color: rgba(255,255,255,.7);
+      color: rgba(255, 255, 255, .7);
 
       line-height: 1.9;
 
@@ -1152,14 +1144,12 @@
       overflow: hidden;
 
       background:
-        linear-gradient(
-          145deg,
+        linear-gradient(145deg,
           #034544,
-          #087f7b
-        );
+          #087f7b);
 
       box-shadow:
-        0 25px 70px rgba(3,69,68,.2);
+        0 25px 70px rgba(3, 69, 68, .2);
 
     }
 
@@ -1177,20 +1167,18 @@
       top: 50%;
 
       transform:
-        translate(-50%,-45%);
+        translate(-50%, -45%);
 
       border-radius:
         140px 140px 0 0;
 
       border:
-        2px solid rgba(227,189,105,.6);
+        2px solid rgba(227, 189, 105, .6);
 
       background:
-        linear-gradient(
-          180deg,
-          rgba(255,255,255,.1),
-          rgba(255,255,255,.02)
-        );
+        linear-gradient(180deg,
+          rgba(255, 255, 255, .1),
+          rgba(255, 255, 255, .02));
 
     }
 
@@ -1210,20 +1198,18 @@
       top: 50%;
 
       transform:
-        translate(-50%,-50%);
+        translate(-50%, -50%);
 
       border:
         2px solid var(--gold-light);
 
       background:
-        radial-gradient(
-          circle,
-          rgba(227,189,105,.25),
-          rgba(8,127,123,.1)
-        );
+        radial-gradient(circle,
+          rgba(227, 189, 105, .25),
+          rgba(8, 127, 123, .1));
 
       box-shadow:
-        0 0 80px rgba(227,189,105,.18);
+        0 0 80px rgba(227, 189, 105, .18);
 
     }
 
@@ -1267,7 +1253,7 @@
         4px solid var(--gold);
 
       background:
-        rgba(8,127,123,.06);
+        rgba(8, 127, 123, .06);
 
       border-radius: 12px;
 
@@ -1287,7 +1273,7 @@
       display: grid;
 
       grid-template-columns:
-        repeat(3,1fr);
+        repeat(3, 1fr);
 
       gap: 22px;
 
@@ -1308,7 +1294,7 @@
       padding: 30px 20px;
 
       box-shadow:
-        0 15px 40px rgba(0,0,0,.05);
+        0 15px 40px rgba(0, 0, 0, .05);
 
       transition: .3s;
 
@@ -1341,11 +1327,9 @@
       color: var(--gold-light);
 
       background:
-        linear-gradient(
-          135deg,
+        linear-gradient(135deg,
           var(--turquoise-deep),
-          var(--turquoise)
-        );
+          var(--turquoise));
 
       border:
         4px solid #eee7d6;
@@ -1393,11 +1377,9 @@
     .contact {
 
       background:
-        linear-gradient(
-          135deg,
+        linear-gradient(135deg,
           #f0ece1,
-          #ffffff
-        );
+          #ffffff);
 
     }
 
@@ -1411,7 +1393,7 @@
       background: white;
 
       border:
-        1px solid rgba(8,127,123,.12);
+        1px solid rgba(8, 127, 123, .12);
 
       border-radius: 28px;
 
@@ -1578,7 +1560,7 @@
     .copyright {
 
       color:
-        rgba(255,255,255,.55);
+        rgba(255, 255, 255, .55);
 
       font-size: 13px;
 
@@ -1643,10 +1625,10 @@
         border-radius: 18px;
 
         background:
-          rgba(255,255,255,.96);
+          rgba(255, 255, 255, .96);
 
         box-shadow:
-          0 20px 50px rgba(0,0,0,.1);
+          0 20px 50px rgba(0, 0, 0, .1);
 
         display: none;
 
@@ -1695,7 +1677,7 @@
       .products-grid {
 
         grid-template-columns:
-          repeat(2,1fr);
+          repeat(2, 1fr);
 
       }
 
@@ -1766,8 +1748,13 @@
       }
 
 
-      .brand-symbol {
+      .brand-logo {
+        width: 40px;
+        height: 40px;
+        flex-basis: 40px;
+      }
 
+      .brand-symbol {
         width: 32px;
 
         height: 32px;
@@ -1864,304 +1851,154 @@
       }
 
     }
-/* =========================================
-   LUXURY SOFT SECTION TRANSITIONS
-========================================= */
 
-.hero,
-.section,
-.esfahan,
-.contact {
-  position: relative;
-}
-
-/* -------------------------
-   Hero → Products
-------------------------- */
-
-.hero {
-  overflow: hidden;
-  padding-bottom: 130px;
-}
-
-.hero::after {
-  content: "";
-  position: absolute;
-  left: -5%;
-  right: -5%;
-  bottom: -70px;
-  height: 140px;
-
-  background: #f7f4ec;
-
-  border-radius:
-    50% 50% 0 0 /
-    100% 100% 0 0;
-
-  z-index: 5;
-}
-
-
-/* -------------------------
-   Products
-------------------------- */
-
-#products {
-  position: relative;
-  z-index: 6;
-
-  margin-top: -1px;
-
-  background:
-    linear-gradient(
-      180deg,
-      #f7f4ec 0%,
-      #ffffff 100%
-    );
-
-  border-radius:
-    70px 70px 0 0;
-
-  padding-top: 110px;
-}
-
-
-/* -------------------------
-   Products → Esfahan
-------------------------- */
-
-#products::after {
-  content: "";
-  position: absolute;
-
-  left: -5%;
-  right: -5%;
-  bottom: -70px;
-
-  height: 140px;
-
-  background: #034544;
-
-  border-radius:
-    0 0 50% 50% /
-    0 0 100% 100%;
-
-  z-index: 3;
-}
-
-
-/* -------------------------
-   Esfahan
-------------------------- */
-
-#esfahan {
-  position: relative;
-  z-index: 4;
-
-  margin-top: 1px;
-
-  border-radius:
-    70px 70px 0 0;
-
-  overflow: hidden;
-}
-
-
-/* -------------------------
-   Esfahan → Story
-------------------------- */
-
-#esfahan::after {
-  content: "";
-  position: absolute;
-
-  left: -5%;
-  right: -5%;
-  bottom: -70px;
-
-  height: 140px;
-
-  background: #f7f4ec;
-
-  border-radius:
-    50% 50% 0 0 /
-    100% 100% 0 0;
-
-  z-index: 5;
-}
-
-
-/* -------------------------
-   Story
-------------------------- */
-
-#story {
-  position: relative;
-
-  border-radius:
-    70px 70px 0 0;
-
-  background:
-    linear-gradient(
-      180deg,
-      #f7f4ec,
-      #ffffff
-    );
-}
-
-
-/* -------------------------
-   Story → Artisans
-------------------------- */
-
-#story::after {
-  content: "";
-  position: absolute;
-
-  left: -5%;
-  right: -5%;
-  bottom: -70px;
-
-  height: 140px;
-
-  background: #ffffff;
-
-  border-radius:
-    0 0 50% 50% /
-    0 0 100% 100%;
-
-  z-index: 3;
-}
-
-
-/* -------------------------
-   Artisans
-------------------------- */
-
-#artisans {
-  position: relative;
-
-  background: #ffffff;
-
-  border-radius:
-    70px 70px 0 0;
-}
-
-
-/* -------------------------
-   Artisans → Contact
-------------------------- */
-
-#artisans::after {
-  content: "";
-  position: absolute;
-
-  left: -5%;
-  right: -5%;
-  bottom: -70px;
-
-  height: 140px;
-
-  background: #f0ece1;
-
-  border-radius:
-    0 0 50% 50% /
-    0 0 100% 100%;
-
-  z-index: 3;
-}
-
-
-/* -------------------------
-   Contact
-------------------------- */
-
-#contact {
-  position: relative;
-
-  background:
-    linear-gradient(
-      135deg,
-      #f0ece1,
-      #ffffff
-    );
-
-  border-radius:
-    70px 70px 0 0;
-}
-
-
-/* -------------------------
-   Footer transition
-------------------------- */
-
-#contact::after {
-  content: "";
-  position: absolute;
-
-  left: -5%;
-  right: -5%;
-  bottom: -60px;
-
-  height: 120px;
-
-  background: #023635;
-
-  border-radius:
-    0 0 50% 50% /
-    0 0 100% 100%;
-
-  z-index: 3;
-}
-
-
-/* -------------------------
-   Smooth edges
-------------------------- */
-
-section {
-  overflow: hidden;
-}
-
-
-/* -------------------------
-   Mobile
-------------------------- */
-
-@media (max-width: 620px) {
-
-  .hero {
-    padding-bottom: 90px;
-  }
-
-  .hero::after {
-    height: 80px;
-    bottom: -40px;
-  }
-
-  #products,
-  #esfahan,
-  #story,
-  #artisans,
-  #contact {
-    border-radius:
-      38px 38px 0 0;
-  }
-
-  #products {
-    padding-top: 90px;
-  }
-
-  #products::after,
-  #esfahan::after,
-  #story::after,
-  #artisans::after,
-  #contact::after {
-    height: 80px;
-    bottom: -40px;
-  }
-
-}
+    /* =========================================
+       REFINED LUXURY SECTION TRANSITIONS
+       Smooth, shallow curves with restrained overlap
+    ========================================= */
+
+    .hero,
+    #products,
+    #esfahan,
+    #story,
+    #artisans,
+    #contact {
+      position: relative;
+      overflow: visible;
+    }
+
+    /* Keep decorative hero glows inside the hero area. */
+    .hero {
+      padding-bottom: 118px;
+    }
+
+    .hero::after,
+    #products::after,
+    #esfahan::after,
+    #story::after,
+    #artisans::after,
+    #contact::after {
+      content: "";
+      position: absolute;
+      left: -3%;
+      width: 106%;
+      height: 76px;
+      pointer-events: none;
+      z-index: 5;
+    }
+
+    /* Hero → Products */
+    .hero::after {
+      bottom: -38px;
+      background: #f7f4ec;
+      border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+    }
+
+    /* Products → Esfahan */
+    #products {
+      margin-top: 0;
+      padding-top: 108px;
+      padding-bottom: 112px;
+      background: linear-gradient(180deg, #f7f4ec 0%, #ffffff 100%);
+      border-radius: 56px 56px 0 0;
+    }
+
+    #products::after {
+      bottom: -38px;
+      background: #034544;
+      border-radius: 0 0 50% 50% / 0 0 100% 100%;
+    }
+
+    /* Esfahan → Story */
+    #esfahan {
+      margin-top: 0;
+      padding-bottom: 112px;
+      border-radius: 56px 56px 0 0;
+      background: linear-gradient(135deg, #034544, #076f6b);
+    }
+
+    #esfahan::after {
+      bottom: -38px;
+      background: #f7f4ec;
+      border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+    }
+
+    /* Story → Artisans */
+    #story {
+      padding-top: 108px;
+      padding-bottom: 112px;
+      border-radius: 56px 56px 0 0;
+      background: linear-gradient(180deg, #f7f4ec 0%, #ffffff 100%);
+    }
+
+    #story::after {
+      bottom: -38px;
+      background: #ffffff;
+      border-radius: 0 0 50% 50% / 0 0 100% 100%;
+    }
+
+    /* Artisans → Contact */
+    #artisans {
+      padding-top: 108px;
+      padding-bottom: 112px;
+      background: #ffffff;
+      border-radius: 56px 56px 0 0;
+    }
+
+    #artisans::after {
+      bottom: -38px;
+      background: #f0ece1;
+      border-radius: 0 0 50% 50% / 0 0 100% 100%;
+    }
+
+    /* Contact → Footer */
+    #contact {
+      padding-top: 108px;
+      padding-bottom: 112px;
+      background: linear-gradient(135deg, #f0ece1, #ffffff);
+      border-radius: 56px 56px 0 0;
+    }
+
+    #contact::after {
+      bottom: -34px;
+      height: 68px;
+      background: #023635;
+      border-radius: 0 0 50% 50% / 0 0 100% 100%;
+    }
+
+    footer {
+      position: relative;
+    }
+
+    @media (max-width: 620px) {
+      .hero {
+        padding-bottom: 86px;
+      }
+
+      .hero::after,
+      #products::after,
+      #esfahan::after,
+      #story::after,
+      #artisans::after {
+        height: 52px;
+        bottom: -26px;
+      }
+
+      #contact::after {
+        height: 48px;
+        bottom: -24px;
+      }
+
+      #products,
+      #esfahan,
+      #story,
+      #artisans,
+      #contact {
+        border-radius: 34px 34px 0 0;
+        padding-top: 82px;
+        padding-bottom: 86px;
+      }
+    }
   </style>
 
 </head>
@@ -2170,349 +2007,311 @@ section {
 <body>
 
 
-<!-- =========================
+  <!-- =========================
      NAV
 ========================= -->
 
-<nav class="nav">
+  <nav class="nav">
 
-  <div class="nav-inner">
+    <div class="nav-inner">
 
-    <a
-      href="#home"
-      class="brand"
-    >
+      <a href="#home" class="brand">
 
-      <span class="brand-symbol">
-        ق
-      </span>
+        <img class="brand-logo" src="./images/logo.webp" alt="لوگوی صنایع دستی قضاوی" width="48" height="48">
 
-      <span>
-        صنایع دستی قضاوی
-      </span>
+        <span>
+          صنایع دستی قضاوی
+        </span>
 
-    </a>
-
-
-    <button
-      class="mobile-menu"
-      id="mobileMenu"
-      aria-label="منوی سایت"
-    >
-      ☰
-    </button>
-
-
-    <div
-      class="nav-links"
-      id="navLinks"
-    >
-
-      <a href="#home">
-        خانه
       </a>
 
-      <a href="#products">
-        محصولات
-      </a>
 
-      <a href="#esfahan">
-        هنرهای اصفهان
-      </a>
+      <button class="mobile-menu" id="mobileMenu" aria-label="منوی سایت">
+        ☰
+      </button>
 
-      <a href="#story">
-        داستان ما
-      </a>
 
-      <a href="#artisans">
-        هنرمندان
-      </a>
+      <div class="nav-links" id="navLinks">
 
-      <a href="#contact">
-        تماس با ما
-      </a>
+        <a href="#home">
+          خانه
+        </a>
+
+        <a href="#products">
+          محصولات
+        </a>
+
+        <a href="#esfahan">
+          هنرهای اصفهان
+        </a>
+
+        <a href="#story">
+          داستان ما
+        </a>
+
+        <a href="#artisans">
+          هنرمندان
+        </a>
+
+        <a href="#contact">
+          تماس با ما
+        </a>
+
+      </div>
 
     </div>
 
-  </div>
-
-</nav>
+  </nav>
 
 
 
-<!-- =========================
+  <!-- =========================
      HERO
 ========================= -->
 
-<section
-  id="home"
-  class="hero"
->
+  <section id="home" class="hero">
 
-  <div class="hero-grid">
+    <div class="hero-grid">
 
-    <div class="hero-content reveal">
+      <div class="hero-content reveal">
 
-      <div class="eyebrow">
-        میراث هنر اصفهان
-      </div>
+        <div class="eyebrow">
+          میراث هنر اصفهان
+        </div>
 
 
-      <h1>
-        هنرِ دست،
-        <br>
-        <span>جانِ اصفهان</span>
-      </h1>
+        <h1>
+          هنرِ دست،
+          <br>
+          <span>جانِ اصفهان</span>
+        </h1>
 
 
-      <p class="hero-description">
+        <p class="hero-description">
 
-        صنایع دستی قضاوی، روایتگر هنر اصیل ایرانی؛
-        جایی که نقش، رنگ، فلز و دست هنرمند
-        در کنار هم خاطره‌ای ماندگار می‌سازند.
+          صنایع دستی قضاوی، روایتگر هنر اصیل ایرانی؛
+          جایی که نقش، رنگ، فلز و دست هنرمند
+          در کنار هم خاطره‌ای ماندگار می‌سازند.
 
-      </p>
-
-
-      <div class="hero-actions">
-
-        <a
-          href="#products"
-          class="btn btn-primary"
-        >
-          مشاهده محصولات
-        </a>
+        </p>
 
 
-        <a
-          href="#story"
-          class="btn btn-gold"
-        >
-          داستان ما
-        </a>
+        <div class="hero-actions">
+
+          <a href="#products" class="btn btn-primary">
+            مشاهده محصولات
+          </a>
+
+
+          <a href="#story" class="btn btn-gold">
+            داستان ما
+          </a>
+
+        </div>
 
       </div>
 
-    </div>
+
+      <div class="hero-visual">
+
+        <canvas id="scene"></canvas>
 
 
-    <div class="hero-visual">
+        <div class="floating-card">
 
-      <canvas id="scene"></canvas>
+          <small>
+            صنایع دستی اصیل
+          </small>
 
+          <strong>
+            ساخته‌شده با عشق در اصفهان
+          </strong>
 
-      <div class="floating-card">
-
-        <small>
-          صنایع دستی اصیل
-        </small>
-
-        <strong>
-          ساخته‌شده با عشق در اصفهان
-        </strong>
+        </div>
 
       </div>
 
     </div>
 
-  </div>
-
-</section>
+  </section>
 
 
 
-<!-- =========================
+  <!-- =========================
      PRODUCTS
 ========================= -->
 
-<section
-  id="products"
-  class="section"
->
+  <section id="products" class="section">
 
-  <div class="container">
+    <div class="container">
 
-    <div class="section-heading reveal">
+      <div class="section-heading reveal">
 
-      <div class="small">
-        گالری محصولات
+        <div class="small">
+          گالری محصولات
+        </div>
+
+        <h2>
+          هنر، در جزئیات زنده است
+        </h2>
+
+        <p>
+          مجموعه‌ای از هنرهای اصیل ایرانی که
+          با دستان هنرمندان ساخته شده‌اند.
+        </p>
+
       </div>
 
-      <h2>
-        هنر، در جزئیات زنده است
-      </h2>
 
-      <p>
-        مجموعه‌ای از هنرهای اصیل ایرانی که
-        با دستان هنرمندان ساخته شده‌اند.
-      </p>
+      <div id="productGrid" class="products-grid reveal">
+
+      </div>
 
     </div>
 
-
-    <div
-      id="productGrid"
-      class="products-grid reveal"
-    >
-
-    </div>
-
-  </div>
-
-</section>
+  </section>
 
 
 
-<!-- =========================
+  <!-- =========================
      ESFAHAN
 ========================= -->
 
-<section
-  id="esfahan"
-  class="section esfahan"
->
+  <section id="esfahan" class="section esfahan">
 
-  <div class="container">
+    <div class="container">
 
-    <div class="section-heading reveal">
+      <div class="section-heading reveal">
 
-      <div class="small">
-        شهر هنر
+        <div class="small">
+          شهر هنر
+        </div>
+
+        <h2>
+          اصفهان، نصف جهان
+        </h2>
+
+        <p>
+          از میدان نقش جهان تا پل خواجو،
+          هر گوشه اصفهان داستانی از هنر و فرهنگ ایرانی دارد.
+        </p>
+
       </div>
 
-      <h2>
-        اصفهان، نصف جهان
-      </h2>
 
-      <p>
-        از میدان نقش جهان تا پل خواجو،
-        هر گوشه اصفهان داستانی از هنر و فرهنگ ایرانی دارد.
-      </p>
+      <div class="landmarks">
 
-    </div>
+        <article class="landmark reveal">
 
+          <div class="landmark-icon">
+            ◈
+          </div>
 
-    <div class="landmarks">
+          <h3>
+            میدان نقش جهان
+          </h3>
 
-      <article class="landmark reveal">
+          <p>
+            قلب تاریخی اصفهان و یکی از باشکوه‌ترین
+            میدان‌های جهان؛ الهام‌بخش نقش‌ها و رنگ‌های هنر ایرانی.
+          </p>
 
-        <div class="landmark-icon">
-          ◈
-        </div>
-
-        <h3>
-          میدان نقش جهان
-        </h3>
-
-        <p>
-          قلب تاریخی اصفهان و یکی از باشکوه‌ترین
-          میدان‌های جهان؛ الهام‌بخش نقش‌ها و رنگ‌های هنر ایرانی.
-        </p>
-
-      </article>
+        </article>
 
 
-      <article class="landmark reveal">
+        <article class="landmark reveal">
 
-        <div class="landmark-icon">
-          ║
-        </div>
+          <div class="landmark-icon">
+            ║
+          </div>
 
-        <h3>
-          سی‌وسه‌پل
-        </h3>
+          <h3>
+            سی‌وسه‌پل
+          </h3>
 
-        <p>
-          شاهکاری از معماری صفوی که بر زاینده‌رود
-          ایستاده و بخشی از هویت تصویری اصفهان است.
-        </p>
+          <p>
+            شاهکاری از معماری صفوی که بر زاینده‌رود
+            ایستاده و بخشی از هویت تصویری اصفهان است.
+          </p>
 
-      </article>
+        </article>
 
 
-      <article class="landmark reveal">
+        <article class="landmark reveal">
 
-        <div class="landmark-icon">
-          ≋
-        </div>
+          <div class="landmark-icon">
+            ≋
+          </div>
 
-        <h3>
-          پل خواجو
-        </h3>
+          <h3>
+            پل خواجو
+          </h3>
 
-        <p>
-          ترکیبی از معماری، آب و موسیقی؛
-          یکی از ماندگارترین نمادهای فرهنگی شهر اصفهان.
-        </p>
+          <p>
+            ترکیبی از معماری، آب و موسیقی؛
+            یکی از ماندگارترین نمادهای فرهنگی شهر اصفهان.
+          </p>
 
-      </article>
+        </article>
+
+      </div>
 
     </div>
 
-  </div>
-
-</section>
+  </section>
 
 
 
-<!-- =========================
+  <!-- =========================
      STORY
 ========================= -->
 
-<section
-  id="story"
-  class="section"
->
+  <section id="story" class="section">
 
-  <div class="container">
+    <div class="container">
 
-    <div class="story">
+      <div class="story">
 
-      <div class="story-visual reveal">
+        <div class="story-visual reveal">
 
-        <div class="story-arch"></div>
+          <div class="story-arch"></div>
 
-        <div class="story-circle"></div>
+          <div class="story-circle"></div>
 
-      </div>
-
-
-      <div class="story-content reveal">
-
-        <div class="eyebrow">
-          داستان ما
         </div>
 
-        <h2>
-          وقتی هنر،
-          <br>
-          روایت می‌شود
-        </h2>
+
+        <div class="story-content reveal">
+
+          <div class="eyebrow">
+            داستان ما
+          </div>
+
+          <h2>
+            وقتی هنر،
+            <br>
+            روایت می‌شود
+          </h2>
 
 
-        <p>
+          <p>
 
-          صنایع دستی قضاوی با الهام از میراث
-          هنری اصفهان شکل گرفته است؛
-          جایی که هنر تنها یک محصول نیست،
-          بلکه بخشی از زندگی و فرهنگ مردم است.
-
-        </p>
+            صنایع دستی قضاوی با الهام از میراث غنی هنری اصفهان شکل گرفته است؛ جایی که هنر، ریشه در تاریخ و فرهنگ دارد و
+            هر اثر، روایتگر ذوق، خلاقیت و دستان هنرمندان ایرانی است.
+          </p>
 
 
-        <p>
+          <p>
+            ما در قضاوی تلاش می‌کنیم اصالت هنرهای سنتی را با نگاهی خلاقانه به دنیای امروز پیوند بزنیم؛ از میناکاری،
+            قلم‌زنی، خاتم‌کاری و هنر فلزکاری گرفته تا طراحی و ساخت ساعت‌های هنری دست‌ساز با ظرافت‌های حکاکی و نقاشی.
+          </p>
+         
 
-          از میناکاری و قلم‌زنی گرفته تا خاتم‌کاری
-          و ظروف مسی، هر قطعه حاصل ساعت‌ها
-          دقت، صبر و عشق یک هنرمند است.
+          <div class="story-highlight">
+            در قضاوی، ما تنها محصول نمی‌سازیم؛ بخشی از هنر، فرهنگ و زیبایی ایران را در قالب آثاری ماندگار به زمان
+            می‌سپاریم.
 
-        </p>
-
-
-        <div class="story-highlight">
-
-          ما باور داریم یک اثر دست‌ساز،
-          بخشی از داستان سازنده‌اش را با خود حمل می‌کند.
+          </div>
 
         </div>
 
@@ -2520,318 +2319,289 @@ section {
 
     </div>
 
-  </div>
-
-</section>
+  </section>
 
 
 
-<!-- =========================
+  <!-- =========================
      ARTISANS
 ========================= -->
 
-<section
-  id="artisans"
-  class="section"
->
+  <section id="artisans" class="section">
 
-  <div class="container">
+    <div class="container">
 
-    <div class="section-heading reveal">
+      <div class="section-heading reveal">
 
-      <div class="small">
-        استادکاران
-      </div>
-
-      <h2>
-        دست‌هایی که هنر می‌آفرینند
-      </h2>
-
-      <p>
-        پشت هر اثر، انسانی ایستاده که سال‌ها
-        برای آموختن و حفظ این هنر تلاش کرده است.
-      </p>
-
-    </div>
-
-
-    <div class="artisans">
-
-      <article class="artisan reveal">
-
-        <div class="artisan-avatar">
-          ✦
-        </div>
-
-        <h3>
-          استاد میناکار
-        </h3>
-
-        <span>
-          هنر میناکاری
-        </span>
-
-        <p>
-          متخصص نقش‌های ظریف و رنگ‌آمیزی
-          سنتی روی ظروف مسی.
-        </p>
-
-      </article>
-
-
-      <article class="artisan reveal">
-
-        <div class="artisan-avatar">
-          ✧
-        </div>
-
-        <h3>
-          استاد قلم‌زن
-        </h3>
-
-        <span>
-          هنر قلم‌زنی
-        </span>
-
-        <p>
-          آفریننده نقش‌های اسلیمی و سنتی
-          با ضربات دقیق قلم بر فلز.
-        </p>
-
-      </article>
-
-
-      <article class="artisan reveal">
-
-        <div class="artisan-avatar">
-          ❖
-        </div>
-
-        <h3>
-          استاد خاتم‌کار
-        </h3>
-
-        <span>
-          هنر خاتم‌کاری
-        </span>
-
-        <p>
-          سازنده نقش‌های هندسی ظریف
-          با قطعات کوچک چوب و فلز.
-        </p>
-
-      </article>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-
-<!-- =========================
-     CONTACT
-========================= -->
-
-<section
-  id="contact"
-  class="section contact"
->
-
-  <div class="container">
-
-    <div class="contact-box reveal">
-
-      <div class="contact-info">
-
-        <div class="eyebrow">
-          ارتباط با ما
+        <div class="small">
+          استادکاران
         </div>
 
         <h2>
-          با قضاوی در ارتباط باشید
+          دست‌هایی که هنر می‌آفرینند
         </h2>
 
         <p>
-          برای سفارش، همکاری یا دریافت اطلاعات
-          بیشتر درباره محصولات با ما در تماس باشید.
+          پشت هر اثر، انسانی ایستاده که سال‌ها
+          برای آموختن و حفظ این هنر تلاش کرده است.
         </p>
 
+      </div>
 
-        <div class="contact-list">
 
-          <div class="contact-item">
-            <strong>موقعیت:</strong>
-            اصفهان، ایران
+      <div class="artisans">
+
+        <article class="artisan reveal">
+
+          <div class="artisan-avatar">
+            ✦
           </div>
 
-          <div class="contact-item">
-            <strong>تلفن:</strong>
-            ۰۳۱-xxxxxxx
+          <h3>
+            استاد میناکار
+          </h3>
+
+          <span>
+            هنر میناکاری
+          </span>
+
+          <p>
+            متخصص نقش‌های ظریف و رنگ‌آمیزی
+            سنتی روی ظروف مسی.
+          </p>
+
+        </article>
+
+
+        <article class="artisan reveal">
+
+          <div class="artisan-avatar">
+            ✧
           </div>
 
-          <div class="contact-item">
-            <strong>ایمیل:</strong>
-            info@example.com
+          <h3>
+            استاد قلم‌زن
+          </h3>
+
+          <span>
+            هنر قلم‌زنی
+          </span>
+
+          <p>
+            آفریننده نقش‌های اسلیمی و سنتی
+            با ضربات دقیق قلم بر فلز.
+          </p>
+
+        </article>
+
+
+        <article class="artisan reveal">
+
+          <div class="artisan-avatar">
+            ❖
+          </div>
+
+          <h3>
+            استاد خاتم‌کار
+          </h3>
+
+          <span>
+            هنر خاتم‌کاری
+          </span>
+
+          <p>
+            سازنده نقش‌های هندسی ظریف
+            با قطعات کوچک چوب و فلز.
+          </p>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- =========================
+     CONTACT
+========================= -->
+
+  <section id="contact" class="section contact">
+
+    <div class="container">
+
+      <div class="contact-box reveal">
+
+        <div class="contact-info">
+
+          <div class="eyebrow">
+            ارتباط با ما
+          </div>
+
+          <h2>
+            با قضاوی در ارتباط باشید
+          </h2>
+
+          <p>
+            برای سفارش، همکاری یا دریافت اطلاعات
+            بیشتر درباره محصولات با ما در تماس باشید.
+          </p>
+
+
+          <div class="contact-list">
+
+            <div class="contact-item">
+              <strong>موقعیت:</strong>
+              اصفهان، ایران
+            </div>
+
+            <div class="contact-item">
+              <strong>تلفن:</strong>
+              ۰۳۱-xxxxxxx
+            </div>
+
+            <div class="contact-item">
+              <strong>ایمیل:</strong>
+              info@example.com
+            </div>
+
           </div>
 
         </div>
 
+
+        <form class="contact-form" onsubmit="submitContact(event)">
+
+          <input type="text" placeholder="نام شما" required>
+
+          <input type="email" placeholder="ایمیل" required>
+
+          <textarea placeholder="پیام شما..." required></textarea>
+
+          <button class="btn btn-primary" type="submit">
+            ارسال پیام
+          </button>
+
+        </form>
+
       </div>
-
-
-      <form
-        class="contact-form"
-        onsubmit="submitContact(event)"
-      >
-
-        <input
-          type="text"
-          placeholder="نام شما"
-          required
-        >
-
-        <input
-          type="email"
-          placeholder="ایمیل"
-          required
-        >
-
-        <textarea
-          placeholder="پیام شما..."
-          required
-        ></textarea>
-
-        <button
-          class="btn btn-primary"
-          type="submit"
-        >
-          ارسال پیام
-        </button>
-
-      </form>
 
     </div>
 
-  </div>
-
-</section>
+  </section>
 
 
 
-<!-- =========================
+  <!-- =========================
      FOOTER
 ========================= -->
 
-<footer>
+  <footer>
 
-  <div class="container">
+    <div class="container">
 
-    <div class="footer-inner">
+      <div class="footer-inner">
 
-      <div class="footer-brand">
+        <div class="footer-brand">
 
-        صنایع دستی
-        <span>
-          قضاوی
-        </span>
+          صنایع دستی
+          <span>
+            قضاوی
+          </span>
+
+        </div>
+
+
+        <div class="copyright">
+
+          © ۱۴۰۵ صنایع دستی قضاوی
+          — تمام حقوق محفوظ است.
+
+        </div>
+
+
+        <a class="admin-link" href="admin.html">
+          ورود به پنل مدیریت
+        </a>
+
+        <a href="/account.html">حساب کاربری</a>
 
       </div>
-
-
-      <div class="copyright">
-
-        © ۱۴۰۵ صنایع دستی قضاوی
-        — تمام حقوق محفوظ است.
-
-      </div>
-
-
-      <a
-        class="admin-link"
-        href="admin.html"
-      >
-        ورود به پنل مدیریت
-      </a>
-      <a href="/account.html">حساب کاربری</a>
-      
-      <a href="/account.html">حساب کاربری</a>
 
     </div>
 
-  </div>
-
-</footer>
+  </footer>
 
 
 
-<script>
+  <script>
 
-/* =========================================
-   MOBILE MENU
-========================================= */
+    /* =========================================
+       MOBILE MENU
+    ========================================= */
 
-const mobileMenu =
-  document.getElementById("mobileMenu");
+    const mobileMenu =
+      document.getElementById("mobileMenu");
 
-const navLinks =
-  document.getElementById("navLinks");
-
-
-mobileMenu.addEventListener(
-  "click",
-  () => {
-
-    navLinks.classList.toggle("open");
-
-  }
-);
+    const navLinks =
+      document.getElementById("navLinks");
 
 
-document
-  .querySelectorAll(".nav-links a")
-  .forEach(link => {
-
-    link.addEventListener(
+    mobileMenu.addEventListener(
       "click",
       () => {
 
-        navLinks.classList.remove("open");
+        navLinks.classList.toggle("open");
 
       }
     );
 
-  });
+
+    document
+      .querySelectorAll(".nav-links a")
+      .forEach(link => {
+
+        link.addEventListener(
+          "click",
+          () => {
+
+            navLinks.classList.remove("open");
+
+          }
+        );
+
+      });
 
 
 
-/* =========================================
-   PRODUCTS FROM LOCAL STORAGE
-========================================= */
+    /* =========================================
+       PRODUCTS FROM LOCAL STORAGE
+    ========================================= */
 
-function loadProducts() {
+    function loadProducts() {
 
-  const products =
-    JSON.parse(
-      localStorage.getItem("qazavi_products")
-      || "[]"
-    );
-
-
-  const activeProducts =
-    products.filter(
-      product => product.active
-    );
+      const products =
+        JSON.parse(
+          localStorage.getItem("qazavi_products")
+          || "[]"
+        );
 
 
-  const grid =
-    document.getElementById("productGrid");
+      const activeProducts =
+        products.filter(
+          product => product.active
+        );
 
 
-  if (!activeProducts.length) {
+      const grid =
+        document.getElementById("productGrid");
 
-    grid.innerHTML = `
+
+      if (!activeProducts.length) {
+
+        grid.innerHTML = `
 
       <div class="empty-products">
 
@@ -2845,31 +2615,31 @@ function loadProducts() {
 
     `;
 
-    return;
+        return;
 
-  }
+      }
 
 
-  grid.innerHTML =
-    activeProducts
-      .map(product => {
+      grid.innerHTML =
+        activeProducts
+          .map(product => {
 
-        const image =
-          product.image
-            ? `
+            const image =
+              product.image
+                ? `
               <img
                 src="${product.image}"
                 alt="${escapeHTML(product.name)}"
               >
             `
-            : `
+                : `
               <div class="product-placeholder">
                 قضاوی
               </div>
             `;
 
 
-        return `
+            return `
 
           <article class="product-card">
 
@@ -2893,13 +2663,12 @@ function loadProducts() {
 
 
               <p>
-                ${
-                  escapeHTML(
-                    product.description
-                    ||
-                    "هنر اصیل ایرانی از صنایع دستی قضاوی"
-                  )
-                }
+                ${escapeHTML(
+              product.description
+              ||
+              "هنر اصیل ایرانی از صنایع دستی قضاوی"
+            )
+              }
               </p>
 
 
@@ -2907,10 +2676,9 @@ function loadProducts() {
 
                 <div class="product-price">
 
-                  ${
-                    Number(product.price)
-                      .toLocaleString("fa-IR")
-                  }
+                  ${Number(product.price)
+                .toLocaleString("fa-IR")
+              }
 
                   تومان
 
@@ -2932,327 +2700,327 @@ function loadProducts() {
 
         `;
 
-      })
-      .join("");
+          })
+          .join("");
 
-}
-
-
-function escapeHTML(text) {
-
-  return String(text || "")
-    .replaceAll("&", "&amp;")
-    .replaceAll("<", "&lt;")
-    .replaceAll(">", "&gt;")
-    .replaceAll('"', "&quot;")
-    .replaceAll("'", "&#039;");
-
-}
+    }
 
 
-loadProducts();
+    function escapeHTML(text) {
+
+      return String(text || "")
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;")
+        .replaceAll("'", "&#039;");
+
+    }
 
 
-
-/* =========================================
-   CONTACT
-========================================= */
-
-function submitContact(event) {
-
-  event.preventDefault();
-
-  alert(
-    "پیام شما ثبت شد. فرم واقعی را بعداً به سیستم ارسال پیام وصل می‌کنیم."
-  );
-
-}
+    loadProducts();
 
 
 
-/* =========================================
-   SCROLL REVEAL
-========================================= */
+    /* =========================================
+       CONTACT
+    ========================================= */
 
-const revealObserver =
-  new IntersectionObserver(
-    entries => {
+    function submitContact(event) {
 
-      entries.forEach(entry => {
+      event.preventDefault();
 
-        if (entry.isIntersecting) {
+      alert(
+        "پیام شما ثبت شد. فرم واقعی را بعداً به سیستم ارسال پیام وصل می‌کنیم."
+      );
 
-          entry.target.classList.add("show");
+    }
 
+
+
+    /* =========================================
+       SCROLL REVEAL
+    ========================================= */
+
+    const revealObserver =
+      new IntersectionObserver(
+        entries => {
+
+          entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+              entry.target.classList.add("show");
+
+            }
+
+          });
+
+        },
+
+        {
+          threshold: .12
         }
+
+      );
+
+
+    document
+      .querySelectorAll(".reveal")
+      .forEach(element => {
+
+        revealObserver.observe(element);
 
       });
 
-    },
-
-    {
-      threshold: .12
-    }
-
-  );
 
 
-document
-  .querySelectorAll(".reveal")
-  .forEach(element => {
+    /* =========================================
+       THREE.JS HERO — TRADITIONAL ENGRAVED COPPER VASE
+    ========================================= */
 
-    revealObserver.observe(element);
+    const canvas = document.getElementById("scene");
 
-  });
-
-
-
-/* =========================================
-   THREE.JS HERO — TRADITIONAL ENGRAVED COPPER VASE
-========================================= */
-
-const canvas = document.getElementById("scene");
-
-if (canvas && typeof THREE !== "undefined") {
-  const scene = new THREE.Scene();
-  const camera = new THREE.PerspectiveCamera(
-    38,
-    Math.max(canvas.clientWidth, 1) / Math.max(canvas.clientHeight, 1),
-    0.1,
-    100
-  );
-  camera.position.set(0, 0.18, 8.6);
-  camera.lookAt(0, -0.05, 0);
-
-  const renderer = new THREE.WebGLRenderer({
-    canvas,
-    alpha: true,
-    antialias: true,
-    powerPreference: "high-performance"
-  });
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
-  renderer.setSize(canvas.clientWidth || 600, canvas.clientHeight || 600, false);
-  renderer.outputEncoding = THREE.sRGBEncoding;
-  renderer.toneMapping = THREE.ACESFilmicToneMapping;
-  renderer.toneMappingExposure = 1.15;
-
-  scene.add(new THREE.HemisphereLight(0xffead2, 0x453027, 1.45));
-  const softbox = new THREE.DirectionalLight(0xffe0b4, 3.2);
-  softbox.position.set(-3.5, 5, 6);
-  scene.add(softbox);
-  const warmRim = new THREE.PointLight(0xff9b55, 95, 18, 2);
-  warmRim.position.set(4, 2.2, -2.5);
-  scene.add(warmRim);
-  const coolFill = new THREE.PointLight(0x8bd1c9, 28, 15, 2);
-  coolFill.position.set(-4, 0, 3);
-  scene.add(coolFill);
-
-  const vaseGroup = new THREE.Group();
-  vaseGroup.position.y = -0.02;
-  scene.add(vaseGroup);
-
-  // Fine hammered-copper surface texture.
-  const textureCanvas = document.createElement("canvas");
-  textureCanvas.width = textureCanvas.height = 256;
-  const ctx = textureCanvas.getContext("2d");
-  const pixels = ctx.createImageData(256, 256);
-  for (let i = 0; i < pixels.data.length; i += 4) {
-    const n = 105 + Math.random() * 100;
-    pixels.data[i] = pixels.data[i + 1] = pixels.data[i + 2] = n;
-    pixels.data[i + 3] = 255;
-  }
-  ctx.putImageData(pixels, 0, 0);
-  const hammerTexture = new THREE.CanvasTexture(textureCanvas);
-  hammerTexture.wrapS = hammerTexture.wrapT = THREE.RepeatWrapping;
-  hammerTexture.repeat.set(3, 2);
-
-  const copper = new THREE.MeshStandardMaterial({
-    color: 0xb96837,
-    metalness: 0.92,
-    roughness: 0.27,
-    bumpMap: hammerTexture,
-    bumpScale: 0.035,
-    side: THREE.DoubleSide
-  });
-  const innerCopper = new THREE.MeshStandardMaterial({
-    color: 0x71391f,
-    metalness: 0.88,
-    roughness: 0.35,
-    side: THREE.DoubleSide
-  });
-  const darkEtch = new THREE.MeshStandardMaterial({
-    color: 0x38251d,
-    metalness: 0.82,
-    roughness: 0.4
-  });
-  const brightCopper = new THREE.MeshStandardMaterial({
-    color: 0xe39a60,
-    metalness: 0.95,
-    roughness: 0.19
-  });
-
-  // Tall bulbous Persian vase: rounded belly, narrow neck and flared mouth.
-  const vaseProfile = [
-    new THREE.Vector2(0.00, -1.48),
-    new THREE.Vector2(0.34, -1.48),
-    new THREE.Vector2(0.47, -1.43),
-    new THREE.Vector2(0.52, -1.32),
-    new THREE.Vector2(0.70, -1.15),
-    new THREE.Vector2(0.91, -0.87),
-    new THREE.Vector2(1.08, -0.53),
-    new THREE.Vector2(1.12, -0.27),
-    new THREE.Vector2(1.04, -0.02),
-    new THREE.Vector2(0.83, 0.17),
-    new THREE.Vector2(0.58, 0.29),
-    new THREE.Vector2(0.43, 0.36),
-    new THREE.Vector2(0.38, 0.49),
-    new THREE.Vector2(0.38, 0.94),
-    new THREE.Vector2(0.43, 1.08),
-    new THREE.Vector2(0.59, 1.14),
-    new THREE.Vector2(0.64, 1.19),
-    new THREE.Vector2(0.62, 1.24),
-    new THREE.Vector2(0.38, 1.22),
-    new THREE.Vector2(0.33, 1.16),
-    new THREE.Vector2(0.31, 1.04),
-    new THREE.Vector2(0.31, 0.51),
-    new THREE.Vector2(0.35, 0.39),
-    new THREE.Vector2(0.57, 0.27),
-    new THREE.Vector2(0.79, 0.10),
-    new THREE.Vector2(0.94, -0.08),
-    new THREE.Vector2(0.98, -0.29),
-    new THREE.Vector2(0.88, -0.58),
-    new THREE.Vector2(0.73, -0.91),
-    new THREE.Vector2(0.57, -1.18),
-    new THREE.Vector2(0.39, -1.31),
-    new THREE.Vector2(0.00, -1.31)
-  ];
-  const body = new THREE.Mesh(new THREE.LatheGeometry(vaseProfile, 180), copper);
-  body.castShadow = true;
-  body.receiveShadow = true;
-  vaseGroup.add(body);
-
-  // Dark inner throat makes the flared opening visibly hollow.
-  const innerThroat = new THREE.Mesh(
-    new THREE.LatheGeometry([
-      new THREE.Vector2(0, 0.58),
-      new THREE.Vector2(0.29, 0.59),
-      new THREE.Vector2(0.30, 0.96),
-      new THREE.Vector2(0.34, 1.13),
-      new THREE.Vector2(0.38, 1.19)
-    ], 120),
-    innerCopper
-  );
-  vaseGroup.add(innerThroat);
-
-  function addRing(radius, tube, y, material) {
-    const mesh = new THREE.Mesh(
-      new THREE.TorusGeometry(radius, tube, 12, 160), material
-    );
-    mesh.rotation.x = Math.PI / 2;
-    mesh.position.y = y;
-    vaseGroup.add(mesh);
-    return mesh;
-  }
-
-  // Polished mouth, neck bands, shoulder and foot details.
-  addRing(0.615, 0.045, 1.205, brightCopper);
-  addRing(0.405, 0.022, 1.075, darkEtch);
-  addRing(0.385, 0.018, 0.91, brightCopper);
-  addRing(0.405, 0.018, 0.47, darkEtch);
-  addRing(0.48, 0.022, 0.32, brightCopper);
-  addRing(1.075, 0.018, -0.40, darkEtch);
-  addRing(0.94, 0.018, -0.77, brightCopper);
-  addRing(0.49, 0.025, -1.39, brightCopper);
-
-  // Raised foot and a fine dark engraved line around its edge.
-  const foot = new THREE.Mesh(
-    new THREE.LatheGeometry([
-      new THREE.Vector2(0.34, -1.53),
-      new THREE.Vector2(0.46, -1.53),
-      new THREE.Vector2(0.51, -1.49),
-      new THREE.Vector2(0.48, -1.43),
-      new THREE.Vector2(0.39, -1.40)
-    ], 100), brightCopper
-  );
-  vaseGroup.add(foot);
-  addRing(0.46, 0.018, -1.50, darkEtch);
-
-  // Tiny repoussé dots follow the rounded belly and the neck.
-  const dotGeometry = new THREE.SphereGeometry(0.022, 10, 10);
-  const dotRows = [
-    { radius: 1.075, y: -0.35, count: 64, size: 1 },
-    { radius: 1.00, y: -0.08, count: 60, size: 0.82 },
-    { radius: 0.88, y: -0.68, count: 54, size: 0.78 },
-    { radius: 0.39, y: 0.70, count: 30, size: 0.7 }
-  ];
-  dotRows.forEach(row => {
-    for (let i = 0; i < row.count; i++) {
-      const a = (i / row.count) * Math.PI * 2;
-      const dot = new THREE.Mesh(dotGeometry, i % 4 === 0 ? brightCopper : darkEtch);
-      dot.position.set(Math.cos(a) * row.radius, row.y, Math.sin(a) * row.radius);
-      dot.scale.setScalar(row.size);
-      vaseGroup.add(dot);
-    }
-  });
-
-  // Floral rosettes evoke traditional hand-engraved Persian copperwork.
-  for (let k = 0; k < 11; k++) {
-    const angle = Math.PI + (k - 5) * 0.16;
-    const radius = 1.075;
-    const flower = new THREE.Group();
-    flower.position.set(Math.cos(angle) * radius, -0.34, Math.sin(angle) * radius);
-    flower.lookAt(0, -0.34, 0);
-    for (let j = 0; j < 8; j++) {
-      const petal = new THREE.Mesh(
-        new THREE.SphereGeometry(0.043, 12, 10), brightCopper
+    if (canvas && typeof THREE !== "undefined") {
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(
+        38,
+        Math.max(canvas.clientWidth, 1) / Math.max(canvas.clientHeight, 1),
+        0.1,
+        100
       );
-      const a = j * Math.PI / 4;
-      petal.position.set(Math.cos(a) * 0.058, Math.sin(a) * 0.058, 0);
-      petal.scale.set(1, 0.7, 0.32);
-      flower.add(petal);
+      camera.position.set(0, 0.18, 8.6);
+      camera.lookAt(0, -0.05, 0);
+
+      const renderer = new THREE.WebGLRenderer({
+        canvas,
+        alpha: true,
+        antialias: true,
+        powerPreference: "high-performance"
+      });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer.setSize(canvas.clientWidth || 600, canvas.clientHeight || 600, false);
+      renderer.outputEncoding = THREE.sRGBEncoding;
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 1.15;
+
+      scene.add(new THREE.HemisphereLight(0xffead2, 0x453027, 1.45));
+      const softbox = new THREE.DirectionalLight(0xffe0b4, 3.2);
+      softbox.position.set(-3.5, 5, 6);
+      scene.add(softbox);
+      const warmRim = new THREE.PointLight(0xff9b55, 95, 18, 2);
+      warmRim.position.set(4, 2.2, -2.5);
+      scene.add(warmRim);
+      const coolFill = new THREE.PointLight(0x8bd1c9, 28, 15, 2);
+      coolFill.position.set(-4, 0, 3);
+      scene.add(coolFill);
+
+      const vaseGroup = new THREE.Group();
+      vaseGroup.position.y = -0.02;
+      scene.add(vaseGroup);
+
+      // Fine hammered-copper surface texture.
+      const textureCanvas = document.createElement("canvas");
+      textureCanvas.width = textureCanvas.height = 256;
+      const ctx = textureCanvas.getContext("2d");
+      const pixels = ctx.createImageData(256, 256);
+      for (let i = 0; i < pixels.data.length; i += 4) {
+        const n = 105 + Math.random() * 100;
+        pixels.data[i] = pixels.data[i + 1] = pixels.data[i + 2] = n;
+        pixels.data[i + 3] = 255;
+      }
+      ctx.putImageData(pixels, 0, 0);
+      const hammerTexture = new THREE.CanvasTexture(textureCanvas);
+      hammerTexture.wrapS = hammerTexture.wrapT = THREE.RepeatWrapping;
+      hammerTexture.repeat.set(3, 2);
+
+      const copper = new THREE.MeshStandardMaterial({
+        color: 0xb96837,
+        metalness: 0.92,
+        roughness: 0.27,
+        bumpMap: hammerTexture,
+        bumpScale: 0.035,
+        side: THREE.DoubleSide
+      });
+      const innerCopper = new THREE.MeshStandardMaterial({
+        color: 0x71391f,
+        metalness: 0.88,
+        roughness: 0.35,
+        side: THREE.DoubleSide
+      });
+      const darkEtch = new THREE.MeshStandardMaterial({
+        color: 0x38251d,
+        metalness: 0.82,
+        roughness: 0.4
+      });
+      const brightCopper = new THREE.MeshStandardMaterial({
+        color: 0xe39a60,
+        metalness: 0.95,
+        roughness: 0.19
+      });
+
+      // Tall bulbous Persian vase: rounded belly, narrow neck and flared mouth.
+      const vaseProfile = [
+        new THREE.Vector2(0.00, -1.48),
+        new THREE.Vector2(0.34, -1.48),
+        new THREE.Vector2(0.47, -1.43),
+        new THREE.Vector2(0.52, -1.32),
+        new THREE.Vector2(0.70, -1.15),
+        new THREE.Vector2(0.91, -0.87),
+        new THREE.Vector2(1.08, -0.53),
+        new THREE.Vector2(1.12, -0.27),
+        new THREE.Vector2(1.04, -0.02),
+        new THREE.Vector2(0.83, 0.17),
+        new THREE.Vector2(0.58, 0.29),
+        new THREE.Vector2(0.43, 0.36),
+        new THREE.Vector2(0.38, 0.49),
+        new THREE.Vector2(0.38, 0.94),
+        new THREE.Vector2(0.43, 1.08),
+        new THREE.Vector2(0.59, 1.14),
+        new THREE.Vector2(0.64, 1.19),
+        new THREE.Vector2(0.62, 1.24),
+        new THREE.Vector2(0.38, 1.22),
+        new THREE.Vector2(0.33, 1.16),
+        new THREE.Vector2(0.31, 1.04),
+        new THREE.Vector2(0.31, 0.51),
+        new THREE.Vector2(0.35, 0.39),
+        new THREE.Vector2(0.57, 0.27),
+        new THREE.Vector2(0.79, 0.10),
+        new THREE.Vector2(0.94, -0.08),
+        new THREE.Vector2(0.98, -0.29),
+        new THREE.Vector2(0.88, -0.58),
+        new THREE.Vector2(0.73, -0.91),
+        new THREE.Vector2(0.57, -1.18),
+        new THREE.Vector2(0.39, -1.31),
+        new THREE.Vector2(0.00, -1.31)
+      ];
+      const body = new THREE.Mesh(new THREE.LatheGeometry(vaseProfile, 180), copper);
+      body.castShadow = true;
+      body.receiveShadow = true;
+      vaseGroup.add(body);
+
+      // Dark inner throat makes the flared opening visibly hollow.
+      const innerThroat = new THREE.Mesh(
+        new THREE.LatheGeometry([
+          new THREE.Vector2(0, 0.58),
+          new THREE.Vector2(0.29, 0.59),
+          new THREE.Vector2(0.30, 0.96),
+          new THREE.Vector2(0.34, 1.13),
+          new THREE.Vector2(0.38, 1.19)
+        ], 120),
+        innerCopper
+      );
+      vaseGroup.add(innerThroat);
+
+      function addRing(radius, tube, y, material) {
+        const mesh = new THREE.Mesh(
+          new THREE.TorusGeometry(radius, tube, 12, 160), material
+        );
+        mesh.rotation.x = Math.PI / 2;
+        mesh.position.y = y;
+        vaseGroup.add(mesh);
+        return mesh;
+      }
+
+      // Polished mouth, neck bands, shoulder and foot details.
+      addRing(0.615, 0.045, 1.205, brightCopper);
+      addRing(0.405, 0.022, 1.075, darkEtch);
+      addRing(0.385, 0.018, 0.91, brightCopper);
+      addRing(0.405, 0.018, 0.47, darkEtch);
+      addRing(0.48, 0.022, 0.32, brightCopper);
+      addRing(1.075, 0.018, -0.40, darkEtch);
+      addRing(0.94, 0.018, -0.77, brightCopper);
+      addRing(0.49, 0.025, -1.39, brightCopper);
+
+      // Raised foot and a fine dark engraved line around its edge.
+      const foot = new THREE.Mesh(
+        new THREE.LatheGeometry([
+          new THREE.Vector2(0.34, -1.53),
+          new THREE.Vector2(0.46, -1.53),
+          new THREE.Vector2(0.51, -1.49),
+          new THREE.Vector2(0.48, -1.43),
+          new THREE.Vector2(0.39, -1.40)
+        ], 100), brightCopper
+      );
+      vaseGroup.add(foot);
+      addRing(0.46, 0.018, -1.50, darkEtch);
+
+      // Tiny repoussé dots follow the rounded belly and the neck.
+      const dotGeometry = new THREE.SphereGeometry(0.022, 10, 10);
+      const dotRows = [
+        { radius: 1.075, y: -0.35, count: 64, size: 1 },
+        { radius: 1.00, y: -0.08, count: 60, size: 0.82 },
+        { radius: 0.88, y: -0.68, count: 54, size: 0.78 },
+        { radius: 0.39, y: 0.70, count: 30, size: 0.7 }
+      ];
+      dotRows.forEach(row => {
+        for (let i = 0; i < row.count; i++) {
+          const a = (i / row.count) * Math.PI * 2;
+          const dot = new THREE.Mesh(dotGeometry, i % 4 === 0 ? brightCopper : darkEtch);
+          dot.position.set(Math.cos(a) * row.radius, row.y, Math.sin(a) * row.radius);
+          dot.scale.setScalar(row.size);
+          vaseGroup.add(dot);
+        }
+      });
+
+      // Floral rosettes evoke traditional hand-engraved Persian copperwork.
+      for (let k = 0; k < 11; k++) {
+        const angle = Math.PI + (k - 5) * 0.16;
+        const radius = 1.075;
+        const flower = new THREE.Group();
+        flower.position.set(Math.cos(angle) * radius, -0.34, Math.sin(angle) * radius);
+        flower.lookAt(0, -0.34, 0);
+        for (let j = 0; j < 8; j++) {
+          const petal = new THREE.Mesh(
+            new THREE.SphereGeometry(0.043, 12, 10), brightCopper
+          );
+          const a = j * Math.PI / 4;
+          petal.position.set(Math.cos(a) * 0.058, Math.sin(a) * 0.058, 0);
+          petal.scale.set(1, 0.7, 0.32);
+          flower.add(petal);
+        }
+        flower.add(new THREE.Mesh(new THREE.SphereGeometry(0.023, 10, 10), darkEtch));
+        vaseGroup.add(flower);
+      }
+
+      const motePositions = [];
+      for (let i = 0; i < 110; i++) {
+        const a = Math.random() * Math.PI * 2;
+        const r = 2.1 + Math.random() * 1.8;
+        motePositions.push(Math.cos(a) * r, (Math.random() - 0.5) * 3.8, Math.sin(a) * r);
+      }
+      const moteGeometry = new THREE.BufferGeometry();
+      moteGeometry.setAttribute("position", new THREE.Float32BufferAttribute(motePositions, 3));
+      const motes = new THREE.Points(moteGeometry, new THREE.PointsMaterial({
+        color: 0xe7b878, size: 0.018, transparent: true, opacity: 0.48
+      }));
+      scene.add(motes);
+
+      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      function animate() {
+        requestAnimationFrame(animate);
+        if (!reducedMotion) {
+          vaseGroup.rotation.y += 0.0018;
+          vaseGroup.position.y = -0.02 + Math.sin(Date.now() * 0.00065) * 0.025;
+          motes.rotation.y -= 0.00018;
+        }
+        renderer.render(scene, camera);
+      }
+      animate();
+
+      function resizeScene() {
+        const width = canvas.clientWidth;
+        const height = canvas.clientHeight;
+        if (!width || !height) return;
+        camera.aspect = width / height;
+        camera.updateProjectionMatrix();
+        renderer.setSize(width, height, false);
+      }
+      window.addEventListener("resize", resizeScene);
+      resizeScene();
     }
-    flower.add(new THREE.Mesh(new THREE.SphereGeometry(0.023, 10, 10), darkEtch));
-    vaseGroup.add(flower);
-  }
 
-  const motePositions = [];
-  for (let i = 0; i < 110; i++) {
-    const a = Math.random() * Math.PI * 2;
-    const r = 2.1 + Math.random() * 1.8;
-    motePositions.push(Math.cos(a) * r, (Math.random() - 0.5) * 3.8, Math.sin(a) * r);
-  }
-  const moteGeometry = new THREE.BufferGeometry();
-  moteGeometry.setAttribute("position", new THREE.Float32BufferAttribute(motePositions, 3));
-  const motes = new THREE.Points(moteGeometry, new THREE.PointsMaterial({
-    color: 0xe7b878, size: 0.018, transparent: true, opacity: 0.48
-  }));
-  scene.add(motes);
-
-  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  function animate() {
-    requestAnimationFrame(animate);
-    if (!reducedMotion) {
-      vaseGroup.rotation.y += 0.0018;
-      vaseGroup.position.y = -0.02 + Math.sin(Date.now() * 0.00065) * 0.025;
-      motes.rotation.y -= 0.00018;
-    }
-    renderer.render(scene, camera);
-  }
-  animate();
-
-  function resizeScene() {
-    const width = canvas.clientWidth;
-    const height = canvas.clientHeight;
-    if (!width || !height) return;
-    camera.aspect = width / height;
-    camera.updateProjectionMatrix();
-    renderer.setSize(width, height, false);
-  }
-  window.addEventListener("resize", resizeScene);
-  resizeScene();
-}
-
-</script>
+  </script>
 
 
 </body>
